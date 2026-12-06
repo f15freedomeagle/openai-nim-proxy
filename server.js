@@ -26,7 +26,7 @@ const ENABLE_THINKING_MODE = false; // Set to true to enable chat_template_kwarg
 const MODEL_MAPPING = {
   'gpt-3.5-turbo': 'nvidia/nemotron-3.5-super-vl-120b-a12b',
   'gpt-4': 'minimaxai/minimax-m3.1-flash',
-  'gpt-4-turbo': 'nvidia/nemotron-3.5-super-vl-120b-a12b',
+  'gpt-4-turbo': 'nvidia/Nemotron-3.5-Bolt-E4B-BF16',
   'gpt-4o': 'moonshotai/kimi-k3.1-pro',
   'claude-3-opus': 'nvidia/nemotron-3.5-lightning-30b-a3b',
   'claude-3-sonnet': 'minimaxai/minimax-m3.1-flash'
