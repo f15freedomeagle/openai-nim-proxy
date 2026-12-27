@@ -28,7 +28,7 @@ const MODEL_MAPPING = {
   'gpt-4': 'thinkingmachines/inkling-2-mini',
   'gpt-4-turbo': 'qwen/Qwen4-35B-A3B',
   'gpt-4o': 'thinkingmachines/inkling-2-mini',
-  'claude-3-opus': 'nvidia/nemotron-3.5-lightning-30b-a3b',
+  'claude-3-opus': 'qwen/Qwen4-35B-A3B',
   'claude-3-sonnet': 'minimaxai/minimax-m3.1-flash'
   };
 
